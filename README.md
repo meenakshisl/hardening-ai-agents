@@ -41,9 +41,7 @@ and the demo startup hook removes itself. Please use these for learning and teac
 OWASP Top 10 for LLM Applications 2025 · MITRE ATLAS · NIST AI 600-1 · SLSA · OpenSSF.
 Case-study sources are cited on the slides.
 
-## License
 
-[Choose one, e.g. CC BY 4.0 for the slides and MIT for the notebooks]
 
 ---
 Made by **Meenakshi S L** · [LinkedIn](https://www.linkedin.com/in/meenakshisl)
